@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Profile</title>
+    <meta charset="UTF-8">
+</head>
+<body style="font-family: Arial; background-color: #f0f0f0; text-align: center;">
+
+    <h1>Welcome to My Profile</h1>
+
+    <img src="https://via.placeholder.com/150" alt="Profile Picture" style="border-radius: 50%;">
+
+    <h2>Hello, I'm Arun!</h2>
+
+    <p>I am learning web development and this is my first HTML page.  
+       I enjoy coding, learning new technologies, and building cool projects.</p>
+
+    <p>📧 Contact me at: <a href="mailto:arun@example.com">arun@example.com</a></p>
+
+</body>
+</html>
